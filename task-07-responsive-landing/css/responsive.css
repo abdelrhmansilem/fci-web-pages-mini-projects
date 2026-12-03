@@ -19,6 +19,10 @@
     min-height: 72px;
   }
 
+  .logo__text {
+    display: block;
+  }
+
   .section {
     padding-block: 3.6rem;
   }

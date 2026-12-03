@@ -6,6 +6,9 @@ Computers & Information.
 **Student:** عبدالرحمن أحمد سليم (Abdelrhman Ahmed Silem)
 **Section:** 5
 
+**Live site:** https://fci-web-pages-mini-projects.vercel.app/
+**Repository:** https://github.com/abdelrhmansilem/fci-web-pages-mini-projects
+
 Open `index.html` for the hub, or jump straight to any task below.
 
 ## Projects
