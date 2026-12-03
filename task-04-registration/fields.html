@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration Form - Field Reference</title>
+</head>
+<body>
+  <header>
+    <h1>Field reference</h1>
+    <p>Every control on the registration form, with the rule the browser enforces.</p>
+  </header>
+
+  <main>
+    <table>
+      <caption>Fields, types and validation rules</caption>
+      <thead>
+        <tr>
+          <th scope="col">Field</th>
+          <th scope="col">Type</th>
+          <th scope="col">Validation rule</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Full name</th><td>text</td><td>required, minlength 3, letters and spaces only</td></tr>
+        <tr><th scope="row">Email address</th><td>email</td><td>required, must look like an address</td></tr>
+        <tr><th scope="row">Mobile number</th><td>tel</td><td>required, pattern 01 followed by 9 digits</td></tr>
+        <tr><th scope="row">Date of birth</th><td>date</td><td>required, between 2000 and 2010</td></tr>
+        <tr><th scope="row">Student ID</th><td>text</td><td>required, exactly 8 digits</td></tr>
+        <tr><th scope="row">Department</th><td>select</td><td>required, grouped with optgroup, placeholder disabled</td></tr>
+        <tr><th scope="row">Academic year</th><td>select</td><td>required, one of four years</td></tr>
+        <tr><th scope="row">GPA</th><td>number</td><td>required, 0 to 4, step 0.01</td></tr>
+        <tr><th scope="row">Courses</th><td>checkbox</td><td>at least two boxes, checked by the student</td></tr>
+        <tr><th scope="row">Notes</th><td>textarea</td><td>optional, maxlength 300</td></tr>
+        <tr><th scope="row">Confirmation</th><td>checkbox</td><td>required</td></tr>
+      </tbody>
+    </table>
+
+    <p><a href="register.html">Back to the form</a></p>
+  </main>
+</body>
+</html>

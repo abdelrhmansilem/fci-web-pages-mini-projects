@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Course Registration Form</title>
+</head>
+<body>
+  <header>
+    <h1>Student course registration</h1>
+    <p>Register for the next semester. All fields marked with an asterisk are required.</p>
+  </header>
+
+  <main>
+    <form action="register.php" method="post">
+      <fieldset>
+        <legend>Personal details</legend>
+
+        <p>
+          <label for="full-name">Full name *</label><br>
+          <input type="text" id="full-name" name="full_name" required minlength="3"
+                 pattern="[A-Za-z\u0600-\u06FF\s.'-]+"
+                 aria-describedby="full-name-hint" autocomplete="name">
+          <br><small id="full-name-hint">At least three letters. Letters, spaces, apostrophes and hyphens only.</small>
+        </p>
+
+        <p>
+          <label for="email">Email address *</label><br>
+          <input type="email" id="email" name="email" required
+                 placeholder="student@example.com" aria-describedby="email-hint" autocomplete="email">
+          <br><small id="email-hint">We send the confirmation to this address.</small>
+        </p>
+
+        <p>
+          <label for="phone">Mobile number *</label><br>
+          <input type="tel" id="phone" name="phone" required pattern="01[0-9]{9}"
+                 placeholder="01012345678" aria-describedby="phone-hint" autocomplete="tel">
+          <br><small id="phone-hint">Eleven digits, starting with 01.</small>
+        </p>
+
+        <p>
+          <label for="birth-date">Date of birth *</label><br>
+          <input type="date" id="birth-date" name="birth_date" required min="2000-01-01" max="2010-12-31">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Academic details</legend>
+
+        <p>
+          <label for="student-id">Student ID *</label><br>
+          <input type="text" id="student-id" name="student_id" required pattern="[0-9]{8}"
+                 inputmode="numeric" aria-describedby="student-id-hint">
+          <br><small id="student-id-hint">Eight digits, as printed on your faculty card.</small>
+        </p>
+
+        <p>
+          <label for="department">Department *</label><br>
+          <select id="department" name="department" required aria-describedby="department-hint">
+            <option value="" disabled selected>Choose a department</option>
+            <optgroup label="Computer Science">
+              <option value="cs-software">Software Engineering</option>
+              <option value="cs-ai">Artificial Intelligence</option>
+              <option value="cs-data">Data Science</option>
+            </optgroup>
+            <optgroup label="Information Systems">
+              <option value="is-business">Business Informatics</option>
+              <option value="is-health">Health Informatics</option>
+            </optgroup>
+            <optgroup label="Information Technology">
+              <option value="it-networks">Networks and Security</option>
+              <option value="it-media">Multimedia Technology</option>
+            </optgroup>
+          </select>
+          <br><small id="department-hint">Your current department decides which courses you may register for.</small>
+        </p>
+
+        <p>
+          <label for="year">Academic year *</label><br>
+          <select id="year" name="academic_year" required>
+            <option value="" disabled selected>Choose a year</option>
+            <option value="1">First year</option>
+            <option value="2">Second year</option>
+            <option value="3">Third year</option>
+            <option value="4">Fourth year</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="gpa">Current GPA *</label><br>
+          <input type="number" id="gpa" name="gpa" required min="0" max="4" step="0.01"
+                 placeholder="3.25" aria-describedby="gpa-hint">
+          <br><small id="gpa-hint">A number between 0.00 and 4.00.</small>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Course selection (choose at least two)</legend>
+
+        <p>
+          <label>
+            <input type="checkbox" name="courses[]" value="CS101">
+            CS101 - Introduction to Programming
+          </label><br>
+
+          <label>
+            <input type="checkbox" name="courses[]" value="CS102">
+            CS102 - Web Pages Programming
+          </label><br>
+
+          <label>
+            <input type="checkbox" name="courses[]" value="CS201">
+            CS201 - Data Structures
+          </label><br>
+
+          <label>
+            <input type="checkbox" name="courses[]" value="CS202">
+            CS202 - Databases
+          </label><br>
+
+          <label>
+            <input type="checkbox" name="courses[]" value="CS203">
+            CS203 - Operating Systems
+          </label><br>
+
+          <label>
+            <input type="checkbox" name="courses[]" value="CS204">
+            CS204 - Computer Networks
+          </label>
+        </p>
+
+        <p>
+          <label for="notes">Notes for the advisor</label><br>
+          <textarea id="notes" name="notes" rows="4" cols="40" maxlength="300"
+                    aria-describedby="notes-hint"></textarea>
+          <br><small id="notes-hint">Optional. Up to 300 characters.</small>
+        </p>
+
+        <p>
+          <label>
+            <input type="checkbox" id="confirm" name="confirm" value="yes" required>
+            I confirm that the details above are correct. *
+          </label>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">Submit registration</button>
+        <button type="reset">Clear the form</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <p><a href="fields.html">What each field accepts</a> &middot; <a href="../index.html">Back to projects</a></p>
+  </footer>
+</body>
+</html>

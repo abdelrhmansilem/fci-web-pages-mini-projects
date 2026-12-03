@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Catalogue - Department of Computer Science</title>
+</head>
+<body>
+  <header>
+    <h1>Course catalogue</h1>
+    <nav>
+      <a href="#programmes">Programmes</a> |
+      <a href="#courses">Courses</a> |
+      <a href="#promo">Promo video</a> |
+      <a href="#map">Campus map</a> |
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="programmes">
+      <h2>Programmes and tracks</h2>
+      <p>Each programme runs for four years. Students pick a track at the start of the third year.</p>
+      <ul>
+        <li>
+          Software Engineering
+          <ul>
+            <li>Web and mobile development</li>
+            <li>Software quality and testing</li>
+          </ul>
+        </li>
+        <li>
+          Artificial Intelligence
+          <ul>
+            <li>Machine learning</li>
+            <li>Natural language processing</li>
+          </ul>
+        </li>
+        <li>
+          Data Science
+          <ul>
+            <li>Data engineering</li>
+            <li>Business analytics</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <article id="courses">
+      <h2>Core courses</h2>
+      <p>The table below lists the courses every student takes before choosing a track.</p>
+      <table>
+        <caption>Core courses, first two years</caption>
+        <thead>
+          <tr>
+            <th scope="col">Code</th>
+            <th scope="col">Course</th>
+            <th scope="col">Year</th>
+            <th scope="col">Credits</th>
+            <th scope="col">Assessment</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">CS101</th>
+            <td>Introduction to Programming</td>
+            <td>1</td>
+            <td>4</td>
+            <td>Labs and final exam</td>
+          </tr>
+          <tr>
+            <th scope="row">CS102</th>
+            <td>Web Pages Programming</td>
+            <td>1</td>
+            <td>3</td>
+            <td>Mini projects</td>
+          </tr>
+          <tr>
+            <th scope="row">CS201</th>
+            <td>Data Structures</td>
+            <td>2</td>
+            <td>4</td>
+            <td>Assignments and final exam</td>
+          </tr>
+          <tr>
+            <th scope="row">CS202</th>
+            <td>Databases</td>
+            <td>2</td>
+            <td>3</td>
+            <td>Project and final exam</td>
+          </tr>
+          <tr>
+            <th scope="row">CS203</th>
+            <td>Operating Systems</td>
+            <td>2</td>
+            <td>4</td>
+            <td>Labs and final exam</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row" colspan="3">Total credits, first two years</th>
+            <td>18</td>
+            <td>5 courses</td>
+          </tr>
+        </tfoot>
+      </table>
+    </article>
+
+    <section id="promo">
+      <h2>Promo video</h2>
+      <figure>
+        <video controls width="640" poster="images/promo-poster.svg" preload="metadata">
+          <source src="media/promo.mp4" type="video/mp4">
+          <track kind="captions" src="media/promo.en.vtt" srclang="en" label="English" default>
+          Your browser does not support the video element.
+          <a href="media/promo.mp4">Download the promo video</a>.
+        </video>
+        <figcaption>Two-minute tour of the department, with English captions.</figcaption>
+      </figure>
+    </section>
+
+    <section id="map">
+      <h2>Campus map</h2>
+      <iframe
+        src="https://www.google.com/maps?q=Faculty+of+Computers+and+Information+Suez+Canal+University&output=embed"
+        width="600" height="360"
+        title="Map showing the Faculty of Computers and Information"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently asked questions</h2>
+
+      <details>
+        <summary>When do I choose a track?</summary>
+        <p>At the end of the second year, after the core courses. The department publishes the available places in June.</p>
+      </details>
+
+      <details>
+        <summary>Can I take a course from another programme?</summary>
+        <p>Yes, up to two elective courses, as long as you have passed the prerequisites listed in the course description.</p>
+      </details>
+
+      <details>
+        <summary>How are lab marks calculated?</summary>
+        <p>Each lab is marked out of ten: five for the weekly task and five for the final lab exam.</p>
+      </details>
+
+      <details>
+        <summary>Where can I find past exams?</summary>
+        <p>The student union archive keeps the last three years of past exams for every core course.</p>
+      </details>
+    </section>
+  </main>
+
+  <aside>
+    <h2>Quick facts</h2>
+    <ul>
+      <li>Programmes: 3</li>
+      <li>Core courses: 5</li>
+      <li>Credits before tracks: 18</li>
+    </ul>
+    <p>Advising hours: Sunday and Tuesday, 11:00 to 13:00, room B-204.</p>
+  </aside>
+
+  <footer>
+    <p>Department of Computer Science &middot; <a href="mailto:info@cs.fci.edu">info@cs.fci.edu</a></p>
+  </footer>
+</body>
+</html>

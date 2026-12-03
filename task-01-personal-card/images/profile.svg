@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title">
+  <title id="title">Illustrated portrait of Abdelrhman Ahmed Silem</title>
+  <rect width="320" height="320" fill="#e8edf5"/>
+  <circle cx="160" cy="160" r="132" fill="#dbe4f0"/>
+  <path d="M46 320c0-62 51-104 114-104s114 42 114 104z" fill="#0b1220"/>
+  <path d="M126 214h68v34a34 34 0 0 1-68 0z" fill="#e3a882"/>
+  <ellipse cx="160" cy="170" rx="58" ry="66" fill="#f0bc94"/>
+  <path d="M102 158c-4-46 24-74 58-74s62 28 58 74c-6-24-20-36-34-40-10 22-42 30-62 26-10 8-16 14-20 14z" fill="#1d2533"/>
+  <circle cx="139" cy="170" r="5" fill="#25303f"/>
+  <circle cx="181" cy="170" r="5" fill="#25303f"/>
+  <path d="M147 198q13 10 26 0" stroke="#b9765a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M112 246l48 26 48-26" stroke="#f97316" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <circle cx="160" cy="272" r="9" fill="#f97316"/>
+</svg>

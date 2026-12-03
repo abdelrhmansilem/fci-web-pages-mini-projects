@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="t">
+  <title id="t">Portrait of Dr. Youssef Kamal</title>
+  <rect width="160" height="160" rx="16" fill="#e7f0ee"/>
+  <path d="M14 160c0-33 27-56 66-56s66 23 66 56z" fill="#1b2a46"/>
+  <path d="M68 106h24v18a12 12 0 0 1-24 0z" fill="#c98f68"/>
+  <ellipse cx="80" cy="80" rx="31" ry="35" fill="#d9a075"/>
+  <path d="M48 74c-1-22 15-36 32-36s33 14 32 36c-3-10-8-16-14-19-8 10-26 14-38 10-6 3-9 6-12 9z" fill="#191d24"/>
+  <path d="M60 100c8 6 14 8 20 8s12-2 20-8c-4 12-11 18-20 18s-16-6-20-18z" fill="#191d24"/>
+  <circle cx="69" cy="79" r="2.6" fill="#25303f"/>
+  <circle cx="91" cy="79" r="2.6" fill="#25303f"/>
+  <path d="M73 95q7 4 14 0" stroke="#b9765a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>

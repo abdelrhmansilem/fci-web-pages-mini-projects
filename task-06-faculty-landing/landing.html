@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faculty of Computers &amp; Information</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header__inner">
+      <a class="logo" href="#hero">
+        <span class="logo__mark" aria-hidden="true">FCI</span>
+        <span class="logo__text">Faculty of Computers<small>&amp; Information</small></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#programmes">Programmes</a>
+        <a href="#news">News</a>
+        <a href="#events">Events</a>
+      </nav>
+      <a class="login" id="login-btn" href="#login">Student login</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero">
+      <img class="hero__media" src="images/campus.svg" alt="" width="1600" height="900">
+      <div class="hero__content shell">
+        <p class="hero__eyebrow">Faculty of Computers &amp; Information</p>
+        <h1 class="hero__title">Build the future with computing</h1>
+        <p class="hero__text">
+          Three accredited programmes, four teaching labs and a faculty that still knows your
+          name in the fourth year.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#programmes">Explore programmes</a>
+          <a class="btn btn--ghost" href="#about">About the faculty</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="shell about">
+        <div class="about__copy">
+          <p class="kicker">About the faculty</p>
+          <h2>Practical computing, taught by people who build things</h2>
+          <p>
+            The Faculty of Computers &amp; Information trains students in software engineering,
+            artificial intelligence and data science. Lectures are paired with weekly labs, and
+            every course ends with a project you can demonstrate.
+          </p>
+          <p>
+            Our labs run on the same tooling used in industry, and the student coding club keeps
+            the building open late for anyone who wants to finish a build.
+          </p>
+        </div>
+        <ul class="stats">
+          <li><strong>3</strong><span>Programmes</span></li>
+          <li><strong>4</strong><span>Teaching labs</span></li>
+          <li><strong>12</strong><span>Academic staff</span></li>
+          <li><strong>900+</strong><span>Students</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="programmes">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Our programmes</p>
+            <h2>Choose the track that fits how you think</h2>
+          </div>
+          <p class="section-head__note">Four years, one graduation project, and a lab group of twenty.</p>
+        </div>
+
+        <ul class="programmes">
+          <li class="programme">
+            <span class="programme__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13 5l-2 14"/></svg>
+            </span>
+            <h3>Software Engineering</h3>
+            <p>Design, build and test the systems people use every day, from web apps to embedded tools.</p>
+            <a href="#programmes">Course plan</a>
+          </li>
+          <li class="programme">
+            <span class="programme__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="17" r="2.5"/><path d="M8.5 7h7M7.4 9.2 11 14.6M16.6 9.2 13 14.6"/></svg>
+            </span>
+            <h3>Artificial Intelligence</h3>
+            <p>Machine learning, Arabic natural language processing and the maths that makes them work.</p>
+            <a href="#programmes">Course plan</a>
+          </li>
+          <li class="programme">
+            <span class="programme__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16"/><path d="M8 19v-6M12 19V9M16 19v-4M20 19V7"/></svg>
+            </span>
+            <h3>Data Science</h3>
+            <p>Collect, clean and explain data, from the database schema to the chart a manager reads.</p>
+            <a href="#programmes">Course plan</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="news-events">
+      <div class="shell news-board">
+        <div class="news" id="news">
+          <p class="kicker">News</p>
+          <h2>What is happening in the faculty</h2>
+
+          <article class="news__lead">
+            <p class="news__date"><time datetime="2026-11-24">24 Nov 2026</time></p>
+            <h3>Registration for the spring semester opens on 1 December</h3>
+            <p>
+              Continuing students register through the student portal. Advisors are available in
+              room B-204 for the first week, and the registration form is open until 12 December.
+            </p>
+            <a href="#news">Read the announcement</a>
+          </article>
+
+          <ul class="news__list">
+            <li>
+              <time datetime="2026-11-18">18 Nov 2026</time>
+              <a href="#news">Two graduation projects selected for the national competition</a>
+            </li>
+            <li>
+              <time datetime="2026-11-09">9 Nov 2026</time>
+              <a href="#news">New GPU cluster installed in lab C-101</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="events" id="events">
+          <p class="kicker">Events</p>
+          <h2>Dates for your diary</h2>
+          <ul class="events__list">
+            <li>
+              <span class="events__date"><strong>02</strong><small>Dec</small></span>
+              <span class="events__body"><strong>Open day</strong> Campus tour and programme talks, 10:00.</span>
+            </li>
+            <li>
+              <span class="events__date"><strong>09</strong><small>Dec</small></span>
+              <span class="events__body"><strong>Web security workshop</strong> Lab B-204, 13:00.</span>
+            </li>
+            <li>
+              <span class="events__date"><strong>16</strong><small>Dec</small></span>
+              <span class="events__body"><strong>Project demo night</strong> Fourth-year projects, main hall.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer__grid">
+      <div class="footer__brand">
+        <span class="logo__mark" aria-hidden="true">FCI</span>
+        <p>Faculty of Computers &amp; Information<br>Computer science, information systems and data.</p>
+      </div>
+      <nav class="footer__col" aria-label="Programmes">
+        <h2>Programmes</h2>
+        <ul>
+          <li><a href="#programmes">Software Engineering</a></li>
+          <li><a href="#programmes">Artificial Intelligence</a></li>
+          <li><a href="#programmes">Data Science</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Faculty">
+        <h2>Faculty</h2>
+        <ul>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#events">Events</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Contact">
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:info@fci.edu">info@fci.edu</a></li>
+          <li><a href="tel:+20212345678">+20&nbsp;2&nbsp;1234&nbsp;5678</a></li>
+          <li><a href="#login">Student portal</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="shell footer__legal">
+      <p>&copy; 2026 Faculty of Computers &amp; Information</p>
+      <p>Built with HTML and CSS only.</p>
+    </div>
+  </footer>
+</body>
+</html>

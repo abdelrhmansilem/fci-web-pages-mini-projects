@@ -1,0 +1,182 @@
+/* =========================================================
+   L07 - Responsive layer
+   Mobile-first: this file ONLY adds width with min-width
+   media queries. Nothing here is a down-scaling override.
+   Breakpoints:
+     600px  - small tablet / large phone landscape
+     768px  - tablet portrait and up
+     1120px - full desktop shell
+   ========================================================= */
+
+/* ---------- 600px ---------- */
+
+@media (min-width: 600px) {
+  .shell {
+    width: min(100% - 3rem, 1120px);
+  }
+
+  .header__inner {
+    min-height: 72px;
+  }
+
+  .section {
+    padding-block: 3.6rem;
+  }
+
+  .stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  /* gallery: 1 column -> 2 columns */
+  .programmes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+  }
+
+  .footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  .footer__legal {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* ---------- 768px ---------- */
+
+@media (min-width: 768px) {
+  .hero {
+    min-height: 78vh;
+    padding-block: 5rem 5.5rem;
+  }
+
+  .hero__content {
+    gap: 1.15rem;
+  }
+
+  .hero__title {
+    font-size: clamp(2.6rem, 5.2vw, 4rem);
+  }
+
+  .hero__text {
+    font-size: 1.05rem;
+  }
+
+  .btn {
+    padding: 0.85rem 1.5rem;
+    font-size: 0.95rem;
+  }
+
+  /* --- navigation becomes a horizontal bar again --- */
+  .nav-toggle-label {
+    display: none;
+  }
+
+  .login {
+    order: 0;
+    margin-left: 0;
+  }
+
+  .nav {
+    order: 0;
+    position: static;
+    display: flex;
+    flex-direction: row;
+    gap: 0.2rem;
+    margin-left: auto;
+    padding: 0;
+    background: none;
+    border-bottom: 0;
+    box-shadow: none;
+  }
+
+  .nav a {
+    padding: 0.5rem 0.9rem;
+    font-size: 0.92rem;
+  }
+
+  .section {
+    padding-block: 4.6rem;
+  }
+
+  .section-head {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-bottom: 2.2rem;
+  }
+
+  .section-head__note {
+    text-align: right;
+  }
+
+  /* about: stacked -> side by side */
+  .about {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: clamp(2rem, 5vw, 4rem);
+  }
+
+  .about__copy {
+    flex: 1 1 58%;
+  }
+
+  .stats {
+    flex: 1 1 42%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-self: stretch;
+  }
+
+  /* news + events: stacked -> two named grid areas */
+  .news-board {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.85fr);
+    grid-template-areas: "news events";
+    gap: clamp(2rem, 5vw, 3.5rem);
+  }
+
+  .news__list li {
+    flex-direction: row;
+    gap: 0.9rem;
+  }
+
+  .news__list time {
+    flex: none;
+    width: 7rem;
+  }
+}
+
+/* ---------- 1120px ---------- */
+
+@media (min-width: 1120px) {
+  /* gallery: 2 columns -> 3 columns */
+  .programmes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.4rem;
+  }
+
+  .footer__grid {
+    grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+}
+
+/* ---------- motion preferences ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__content > * {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

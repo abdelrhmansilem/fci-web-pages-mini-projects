@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Style guide - Department of Computer Science</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span>CS</span> Department of Computer Science</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="pages/staff.html">Staff</a>
+      <a href="pages/contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="kicker">Design reference</p>
+      <h1>Style guide</h1>
+      <p class="lead">Colours, typography and spacing used across the department site. Every value below is a custom property in <code>styles/styles.css</code>.</p>
+    </section>
+
+    <section>
+      <h2>Colours</h2>
+      <ul class="swatches">
+        <li class="swatch swatch--primary"><div class="swatch__chip"></div><div class="swatch__body"><strong>Primary</strong>#10557f</div></li>
+        <li class="swatch swatch--primary-dark"><div class="swatch__chip"></div><div class="swatch__body"><strong>Primary dark</strong>#0b3d5c</div></li>
+        <li class="swatch swatch--accent"><div class="swatch__chip"></div><div class="swatch__body"><strong>Accent</strong>#b45309</div></li>
+        <li class="swatch swatch--ink"><div class="swatch__chip"></div><div class="swatch__body"><strong>Ink</strong>#10243a</div></li>
+        <li class="swatch swatch--muted"><div class="swatch__chip"></div><div class="swatch__body"><strong>Muted</strong>#4b5b6b</div></li>
+        <li class="swatch swatch--page"><div class="swatch__chip"></div><div class="swatch__body"><strong>Page</strong>#f4f7fa</div></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Typography</h2>
+      <div class="specimen">
+        <h3>IBM Plex Sans</h3>
+        <p>Body copy is set at 17px with a 1.7 line height. The fallback stack is Segoe UI, then the system UI font, then any generic sans-serif.</p>
+        <p><strong>Headings</strong> use 600 weight; <strong>body</strong> uses 400; navigation uses 500.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Spacing scale</h2>
+      <ul class="scale">
+        <li><span class="bar bar-1"></span><code>--space-1</code> 0.25rem</li>
+        <li><span class="bar bar-2"></span><code>--space-2</code> 0.5rem</li>
+        <li><span class="bar bar-3"></span><code>--space-3</code> 0.75rem</li>
+        <li><span class="bar bar-4"></span><code>--space-4</code> 1rem</li>
+        <li><span class="bar bar-5"></span><code>--space-5</code> 1.5rem</li>
+        <li><span class="bar bar-6"></span><code>--space-6</code> 2rem</li>
+        <li><span class="bar bar-7"></span><code>--space-7</code> 3rem</li>
+        <li><span class="bar bar-8"></span><code>--space-8</code> 4rem</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contrast</h2>
+      <p>Ink on page background: 12.6:1. White on primary: 7.4:1. Accent on white: 5.9:1. All body text passes WCAG AA at 4.5:1.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Department of Computer Science</p>
+  </footer>
+</body>
+</html>

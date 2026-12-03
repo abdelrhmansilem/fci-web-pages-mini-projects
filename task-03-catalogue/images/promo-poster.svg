@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="t">
+  <title id="t">Promo video poster: Department of Computer Science</title>
+  <rect width="1280" height="720" fill="#0b1220"/>
+  <circle cx="1050" cy="140" r="260" fill="#f97316" opacity="0.12"/>
+  <circle cx="220" cy="640" r="300" fill="#0f766e" opacity="0.18"/>
+  <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+    <path d="M0 180h1280M0 360h1280M0 540h1280M320 0v720M640 0v720M960 0v720"/>
+  </g>
+  <text x="90" y="300" font-family="Segoe UI, sans-serif" font-size="26" letter-spacing="8" fill="#ffb27a">FACULTY OF COMPUTERS AND INFORMATION</text>
+  <text x="90" y="390" font-family="Segoe UI, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Department of</text>
+  <text x="90" y="472" font-family="Segoe UI, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Computer Science</text>
+  <text x="90" y="540" font-family="Segoe UI, sans-serif" font-size="28" fill="#c3ccdb">Three programmes. Four labs. One coding club.</text>
+  <g transform="translate(90 600)">
+    <rect width="200" height="54" rx="27" fill="#f97316"/>
+    <text x="100" y="35" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="20" font-weight="600" fill="#0b1220">Watch the tour</text>
+  </g>
+</svg>
