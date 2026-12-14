@@ -1,0 +1,241 @@
+/* ============================================================
+   Faculty landing page - layout (project 06)
+   Flexbox for the header and hero, Grid for the card gallery
+   and the news area. No floats, no layout tables, no framework.
+   ============================================================ */
+
+/* ---------- web font: Inter, self-hosted ---------- */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/inter-400.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/inter-700.ttf") format("truetype");
+}
+
+/* ---------- tokens ---------- */
+:root {
+  --color-ink: #0d2137;
+  --color-text: #42596f;
+  --color-muted: #6d8298;
+  --color-line: #e0e7ee;
+  --color-surface: #ffffff;
+  --color-canvas: #f4f7fa;
+  --color-accent: #0f766e;
+  --color-accent-soft: #e7f3f1;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 5.5rem;
+
+  --radius-sm: 0.6rem;
+  --radius: 1rem;
+  --shadow-sm: 0 1px 2px rgba(13, 33, 55, 0.06);
+  --shadow: 0 24px 48px -32px rgba(13, 33, 55, 0.5);
+  --wrap: 72rem;
+
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* ---------- reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- page ---------- */
+body {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--color-text);
+  background-color: var(--color-canvas);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-ink);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+/* ---------- sticky header, logo left, navigation right ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.site-header__inner {
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding: var(--space-3) var(--space-5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+/* ---------- hero ---------- */
+.hero {
+  padding: var(--space-9) var(--space-5);
+  background-color: var(--color-ink);
+  background-image: radial-gradient(circle at 25% 15%, rgba(15, 118, 110, 0.4), transparent 55%),
+                    radial-gradient(circle at 85% 85%, rgba(15, 118, 110, 0.22), transparent 50%);
+  text-align: center;
+}
+
+.hero__inner {
+  max-width: 44rem;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero__title {
+  font-size: clamp(2.25rem, 1.5rem + 3vw, 3.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  color: var(--color-surface);
+}
+
+.hero__text {
+  margin-top: var(--space-5);
+  max-width: 34rem;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #c3d0dd;
+}
+
+.hero__actions {
+  margin-top: var(--space-6);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+/* ---------- sections ---------- */
+.section {
+  padding: var(--space-9) var(--space-5);
+}
+
+.section--tint {
+  background-color: var(--color-surface);
+  border-block: 1px solid var(--color-line);
+}
+
+.section__inner {
+  max-width: var(--wrap);
+  margin-inline: auto;
+}
+
+.section__title {
+  font-size: clamp(1.625rem, 1.3rem + 1vw, 2.125rem);
+  letter-spacing: -0.025em;
+}
+
+.section__text {
+  margin-top: var(--space-3);
+  max-width: 62ch;
+  font-size: 1.0625rem;
+  color: var(--color-text);
+}
+
+.section__text + .section__text {
+  margin-top: var(--space-4);
+}
+
+/* ---------- card gallery: auto-fit grid ---------- */
+.card-grid {
+  margin-top: var(--space-6);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: var(--space-5);
+}
+
+/* ---------- news and events: named grid areas ---------- */
+.news__grid {
+  margin-top: var(--space-6);
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  grid-template-rows: auto auto;
+  grid-template-areas:
+    "lead one"
+    "lead two";
+  gap: var(--space-5);
+}
+
+.news__item--lead {
+  grid-area: lead;
+}
+
+.news__item--one {
+  grid-area: one;
+}
+
+.news__item--two {
+  grid-area: two;
+}
+
+/* ---------- footer: three columns ---------- */
+.site-footer {
+  padding: var(--space-8) var(--space-5) var(--space-6);
+  background-color: var(--color-ink);
+}
+
+.site-footer__inner {
+  max-width: var(--wrap);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-6);
+}
+
+.site-footer__note {
+  max-width: var(--wrap);
+  margin: var(--space-7) auto 0;
+  padding-top: var(--space-5);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.8125rem;
+  color: #93a5b6;
+}

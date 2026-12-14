@@ -1,171 +1,151 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Course Catalogue - Department of Computer Science</title>
+  <title>CS Course Catalogue | Department of Computer Science</title>
 </head>
 <body>
   <header>
-    <h1>Course catalogue</h1>
+    <h1>CS Course Catalogue</h1>
+    <p>Department of Computer Science, Faculty of Computers and Information</p>
     <nav>
-      <a href="#programmes">Programmes</a> |
-      <a href="#courses">Courses</a> |
-      <a href="#promo">Promo video</a> |
-      <a href="#map">Campus map</a> |
-      <a href="#faq">FAQ</a>
+      <ul>
+        <li><a href="#programmes">Programmes</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
     </nav>
   </header>
 
   <main>
     <section id="programmes">
       <h2>Programmes and tracks</h2>
-      <p>Each programme runs for four years. Students pick a track at the start of the third year.</p>
+      <p>Every programme runs for four years. From year three the students pick one of two tracks.</p>
       <ul>
-        <li>
-          Software Engineering
+        <li>Computer Science
           <ul>
-            <li>Web and mobile development</li>
-            <li>Software quality and testing</li>
+            <li>Artificial Intelligence</li>
+            <li>Data Science</li>
           </ul>
         </li>
-        <li>
-          Artificial Intelligence
+        <li>Information Systems
           <ul>
-            <li>Machine learning</li>
-            <li>Natural language processing</li>
+            <li>Business Analytics</li>
+            <li>Enterprise Systems</li>
           </ul>
         </li>
-        <li>
-          Data Science
+        <li>Software Engineering
           <ul>
-            <li>Data engineering</li>
-            <li>Business analytics</li>
+            <li>Web and Mobile Development</li>
+            <li>Quality Engineering</li>
           </ul>
         </li>
       </ul>
     </section>
 
-    <article id="courses">
-      <h2>Core courses</h2>
-      <p>The table below lists the courses every student takes before choosing a track.</p>
+    <section id="courses">
+      <h2>Year 3 courses</h2>
+      <p>These are the six courses of the first term of year three, with the credit hours of each.</p>
       <table>
-        <caption>Core courses, first two years</caption>
+        <caption>Year 3, term 1 courses</caption>
         <thead>
           <tr>
             <th scope="col">Code</th>
             <th scope="col">Course</th>
-            <th scope="col">Year</th>
             <th scope="col">Credits</th>
-            <th scope="col">Assessment</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <th scope="row">CS101</th>
-            <td>Introduction to Programming</td>
-            <td>1</td>
-            <td>4</td>
-            <td>Labs and final exam</td>
-          </tr>
-          <tr>
-            <th scope="row">CS102</th>
-            <td>Web Pages Programming</td>
-            <td>1</td>
+            <th scope="row">CS301</th>
+            <td>Webpages Programming</td>
             <td>3</td>
-            <td>Mini projects</td>
           </tr>
           <tr>
-            <th scope="row">CS201</th>
-            <td>Data Structures</td>
-            <td>2</td>
-            <td>4</td>
-            <td>Assignments and final exam</td>
-          </tr>
-          <tr>
-            <th scope="row">CS202</th>
-            <td>Databases</td>
-            <td>2</td>
+            <th scope="row">CS302</th>
+            <td>Artificial Intelligence</td>
             <td>3</td>
-            <td>Project and final exam</td>
           </tr>
           <tr>
-            <th scope="row">CS203</th>
+            <th scope="row">CS303</th>
+            <td>Computer Networks</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <th scope="row">CS304</th>
             <td>Operating Systems</td>
-            <td>2</td>
-            <td>4</td>
-            <td>Labs and final exam</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <th scope="row">IS301</th>
+            <td>Database Systems</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <th scope="row">SE301</th>
+            <td>Software Engineering</td>
+            <td>3</td>
           </tr>
         </tbody>
         <tfoot>
           <tr>
-            <th scope="row" colspan="3">Total credits, first two years</th>
+            <td colspan="2">Total credits</td>
             <td>18</td>
-            <td>5 courses</td>
           </tr>
         </tfoot>
       </table>
-    </article>
+    </section>
 
-    <section id="promo">
-      <h2>Promo video</h2>
-      <figure>
-        <video controls width="640" poster="images/promo-poster.svg" preload="metadata">
+    <section id="media">
+      <h2>Promo video and campus map</h2>
+      <article>
+        <h3>A short introduction to the department</h3>
+        <p>Eight seconds long, captioned in English.</p>
+        <video controls width="640" height="360" poster="media/promo-poster.png">
           <source src="media/promo.mp4" type="video/mp4">
-          <track kind="captions" src="media/promo.en.vtt" srclang="en" label="English" default>
-          Your browser does not support the video element.
-          <a href="media/promo.mp4">Download the promo video</a>.
+          <track kind="captions" src="captions/promo-en.vtt" srclang="en" label="English" default>
+          <p>Your browser cannot play this video. <a href="media/promo.mp4">Download the promo video</a> instead.</p>
         </video>
-        <figcaption>Two-minute tour of the department, with English captions.</figcaption>
-      </figure>
+      </article>
+
+      <p>The map below shows the department building and the labs on the Ismailia campus.</p>
+      <iframe src="media/map.html" title="Map of the department building and labs on the Ismailia campus" width="640" height="360" loading="lazy"></iframe>
     </section>
 
-    <section id="map">
-      <h2>Campus map</h2>
-      <iframe
-        src="https://www.google.com/maps?q=Faculty+of+Computers+and+Information+Suez+Canal+University&output=embed"
-        width="600" height="360"
-        title="Map showing the Faculty of Computers and Information"
-        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </section>
+    <aside>
+      <h2>Related pages</h2>
+      <ul>
+        <li><a href="#courses">The full course list for this term</a></li>
+        <li><a href="#programmes">Programmes and tracks</a></li>
+        <li><a href="#faq">Answers to the usual questions</a></li>
+      </ul>
+    </aside>
 
     <section id="faq">
       <h2>Frequently asked questions</h2>
-
       <details>
-        <summary>When do I choose a track?</summary>
-        <p>At the end of the second year, after the core courses. The department publishes the available places in June.</p>
+        <summary>How many electives can I take?</summary>
+        <p>Two electives in year three and two more in year four. Each elective is worth three credits.</p>
       </details>
-
       <details>
-        <summary>Can I take a course from another programme?</summary>
-        <p>Yes, up to two elective courses, as long as you have passed the prerequisites listed in the course description.</p>
+        <summary>Is the lab mandatory?</summary>
+        <p>Yes. The lab is part of the course grade, and a student who misses more than three labs sits the practical exam again in the summer round.</p>
       </details>
-
       <details>
-        <summary>How are lab marks calculated?</summary>
-        <p>Each lab is marked out of ten: five for the weekly task and five for the final lab exam.</p>
+        <summary>Can I take a course from another department?</summary>
+        <p>You can take one course from another department in year four, if the department council approves the choice before the term starts.</p>
       </details>
-
       <details>
-        <summary>Where can I find past exams?</summary>
-        <p>The student union archive keeps the last three years of past exams for every core course.</p>
+        <summary>Where do I find the exam schedule?</summary>
+        <p>The faculty publishes the exam schedule two weeks before the exams, and the department office posts a copy on the board next to the labs.</p>
       </details>
     </section>
   </main>
 
-  <aside>
-    <h2>Quick facts</h2>
-    <ul>
-      <li>Programmes: 3</li>
-      <li>Core courses: 5</li>
-      <li>Credits before tracks: 18</li>
-    </ul>
-    <p>Advising hours: Sunday and Tuesday, 11:00 to 13:00, room B-204.</p>
-  </aside>
-
   <footer>
-    <p>Department of Computer Science &middot; <a href="mailto:info@cs.fci.edu">info@cs.fci.edu</a></p>
+    <p>Department of Computer Science, Faculty of Computers and Information, Suez Canal University. Course data for 2026.</p>
   </footer>
 </body>
 </html>

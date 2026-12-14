@@ -1,23 +1,22 @@
-# L02 - Three-Page Department Mini-Site
+# Three-Page Department Mini-Site
 
-Plain HTML only: no stylesheet, no scripts.
-
-## Pages
-
-| File | Purpose |
-| --- | --- |
-| `index.html` | Welcome heading, two paragraphs, a captioned figure |
-| `pages/staff.html` | Four staff members, each with a photo and a short bio |
-| `pages/contact.html` | Email, phone and map links, plus an in-page "Back to top" link |
-
-## Navigation
-
-The same navigation bar appears on all three pages. Relative paths change per depth:
-
-- from the root: `pages/staff.html`
-- from `pages/`: `../index.html`
+Three HTML pages for a department: `index.html`, `pages/staff.html` and `pages/contact.html`.
+Every page is valid HTML5, has no CSS (styling comes in project 05) and shares the same navigation bar.
 
 ## Elements used
 
-`header`, `nav`, `main`, `section`, `article`, `figure`, `figcaption`, `h1`-`h3`,
-`p`, `ul`, `li`, `a`, `img` (with `alt`), `footer`, `mailto:` and `tel:` links.
+- `header`, `nav`, `main`, `section`, `footer` for the page regions
+- `h1`, `h2`, `h3` for the heading outline (one `h1` per page, no skipped levels)
+- `p`, `ul`, `li` for text and the navigation list
+- `figure` + `figcaption` for the captioned photo on the home page
+- `img` with `alt` text on every image
+- `address` for the department postal address
+- `a` with `mailto:`, `tel:` and an external map link
+- `aria-current="page"` on the link of the page you are on
+- relative paths: `index.html` and `pages/…` from the root, `../index.html` and `../images/…` from the pages folder
+- an in-page `#top` link ("Back to top") on the contact page
+
+## Notes
+
+- Staff names, e-mail and phone number are placeholders.
+- Validator screenshots for all three pages are in `docs/`.

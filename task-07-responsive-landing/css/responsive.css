@@ -1,180 +1,139 @@
-/* =========================================================
-   L07 - Responsive layer
-   Mobile-first: this file ONLY adds width with min-width
-   media queries. Nothing here is a down-scaling override.
-   Breakpoints:
-     600px  - small tablet / large phone landscape
-     768px  - tablet portrait and up
-     1120px - full desktop shell
-   ========================================================= */
+/* ============================================================
+   Faculty landing page - responsive layer (project 07)
+   Two min-width breakpoints on top of the mobile-first files:
+     40em  - 640px and up: inline navigation, two columns
+     60em  - 960px and up: three columns, wider spacing
+   Also holds the one keyframe animation and the
+   prefers-reduced-motion switch.
+   ============================================================ */
 
-/* ---------- 600px ---------- */
-
-@media (min-width: 600px) {
-  .shell {
-    width: min(100% - 3rem, 1120px);
+/* ---------- one keyframe animation: the hero rises in ---------- */
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
   }
 
-  .header__inner {
-    min-height: 72px;
-  }
-
-  .logo__text {
-    display: block;
-  }
-
-  .section {
-    padding-block: 3.6rem;
-  }
-
-  .stats {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  /* gallery: 1 column -> 2 columns */
-  .programmes {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.2rem;
-  }
-
-  .footer__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2rem;
-  }
-
-  .footer__legal {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-/* ---------- 768px ---------- */
+.hero__title {
+  animation: hero-rise 0.6s ease-out both;
+}
 
-@media (min-width: 768px) {
-  .hero {
-    min-height: 78vh;
-    padding-block: 5rem 5.5rem;
+.hero__text {
+  animation: hero-rise 0.6s ease-out 0.1s both;
+}
+
+.hero__actions {
+  animation: hero-rise 0.6s ease-out 0.2s both;
+}
+
+/* ---------- 40em: 640px and up ---------- */
+@media (min-width: 40em) {
+  .site-header__inner {
+    padding: var(--space-3) var(--space-5);
+    flex-wrap: nowrap;
   }
 
-  .hero__content {
-    gap: 1.15rem;
-  }
-
-  .hero__title {
-    font-size: clamp(2.6rem, 5.2vw, 4rem);
-  }
-
-  .hero__text {
-    font-size: 1.05rem;
-  }
-
-  .btn {
-    padding: 0.85rem 1.5rem;
-    font-size: 0.95rem;
-  }
-
-  /* --- navigation becomes a horizontal bar again --- */
-  .nav-toggle-label {
+  .nav-toggle__label {
     display: none;
   }
 
-  .login {
-    order: 0;
-    margin-left: 0;
+  .site-nav {
+    display: block;
+    width: auto;
+    padding-top: 0;
+    border-top: 0;
   }
 
-  .nav {
-    order: 0;
-    position: static;
+  .site-nav__list {
     display: flex;
-    flex-direction: row;
-    gap: 0.2rem;
-    margin-left: auto;
-    padding: 0;
-    background: none;
-    border-bottom: 0;
-    box-shadow: none;
+    align-items: center;
+    gap: var(--space-1);
   }
 
-  .nav a {
-    padding: 0.5rem 0.9rem;
-    font-size: 0.92rem;
+  .hero {
+    padding: var(--space-9) var(--space-5);
+  }
+
+  .hero__text {
+    font-size: 1.125rem;
+  }
+
+  .hero__image {
+    max-width: 36rem;
   }
 
   .section {
-    padding-block: 4.6rem;
+    padding: var(--space-9) var(--space-5);
   }
 
-  .section-head {
-    flex-direction: row;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 2rem;
-    margin-bottom: 2.2rem;
+  .card-grid {
+    margin-top: var(--space-6);
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-5);
   }
 
-  .section-head__note {
-    text-align: right;
+  .news__grid {
+    margin-top: var(--space-6);
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "lead lead"
+      "one two";
+    gap: var(--space-5);
   }
 
-  /* about: stacked -> side by side */
-  .about {
-    flex-direction: row;
-    align-items: flex-start;
-    gap: clamp(2rem, 5vw, 4rem);
+  .site-footer {
+    padding: var(--space-8) var(--space-5) var(--space-6);
   }
 
-  .about__copy {
-    flex: 1 1 58%;
-  }
-
-  .stats {
-    flex: 1 1 42%;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-self: stretch;
-  }
-
-  /* news + events: stacked -> two named grid areas */
-  .news-board {
-    grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.85fr);
-    grid-template-areas: "news events";
-    gap: clamp(2rem, 5vw, 3.5rem);
-  }
-
-  .news__list li {
-    flex-direction: row;
-    gap: 0.9rem;
-  }
-
-  .news__list time {
-    flex: none;
-    width: 7rem;
+  .site-footer__inner {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-/* ---------- 1120px ---------- */
-
-@media (min-width: 1120px) {
-  /* gallery: 2 columns -> 3 columns */
-  .programmes {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.4rem;
+/* ---------- 60em: 960px and up ---------- */
+@media (min-width: 60em) {
+  .hero {
+    padding: 4.5rem var(--space-5) 3.5rem;
   }
 
-  .footer__grid {
-    grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
-    gap: 2.5rem;
+  .hero__image {
+    max-width: 36rem;
+    margin-top: var(--space-7);
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .news__grid {
+    grid-template-columns: 1.35fr 1fr;
+    grid-template-areas:
+      "lead one"
+      "lead two";
+  }
+
+  .news__item--lead {
+    padding: var(--space-7);
+  }
+
+  .news__item--lead .news__title {
+    font-size: 1.75rem;
+  }
+
+  .site-footer__inner {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
   }
 }
 
-/* ---------- motion preferences ---------- */
-
+/* ---------- motion off when the visitor asks for it ---------- */
 @media (prefers-reduced-motion: reduce) {
-  .hero__content > * {
-    animation: none;
-  }
-
   *,
   *::before,
   *::after {
@@ -182,5 +141,11 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
+  }
+
+  .hero__title,
+  .hero__text,
+  .hero__actions {
+    animation: none !important;
   }
 }
